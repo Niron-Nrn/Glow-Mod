@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "glowmod",
+  "version": "${version}",
+  "name": "GlowMod",
+  "description": "Client-side mod to apply glow effect to specific players.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.glowmod.GlowMod"
+    ]
+  },
+  "mixins": [
+    "glowmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
